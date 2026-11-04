@@ -1,4 +1,4 @@
-# AlphaEngine - Quant Infrastructure
+# AlphaEngine - Quant Infrastructure 
 
 **Last verified: 2026-09-04.** Current topology, contract, dependency, and test
 facts are centralised in [`docs/CURRENT_STATE.md`](docs/CURRENT_STATE.md).
@@ -13,7 +13,7 @@ Two parts, in two directories. Start with whichever question you came for.
 | **Part 1** | What is wrong with 298 rows of LLM usage data, and what does the spend actually tell you? | [`Part1_Data_Handling/`](Part1_Data_Handling/) |
 | **Part 2** | **AlphaEngine** — infrastructure a quant desk runs on, built end to end | [`Part2_Infrastructure/`](Part2_Infrastructure/) |
 
-### Start here, with ten minutes
+### Get started
 
 - **What it is:** the [Part 2 summary below](#part-2--alphaengine) — one paragraph, three modules, and
   [`docs/product/FEATURE_TOUR.md`](docs/product/FEATURE_TOUR.md) when a walkthrough beats a summary.
