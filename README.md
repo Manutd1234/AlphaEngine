@@ -1,6 +1,6 @@
 # AlphaEngine - Quant Infrastructure 
 
-** Current topology, contract, dependency, and test facts are centralised in [`docs/CURRENT_STATE.md`](docs/CURRENT_STATE.md).**
+**Current topology, contract, dependency, and test facts are centralised in [`docs/CURRENT_STATE.md`](docs/CURRENT_STATE.md).**
 
 Two parts, in two directories.
 
