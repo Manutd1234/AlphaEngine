@@ -1,12 +1,8 @@
 # AlphaEngine - Quant Infrastructure 
 
-**Last verified: 2026-09-04.** Current topology, contract, dependency, and test
-facts are centralised in [`docs/CURRENT_STATE.md`](docs/CURRENT_STATE.md).
-Measurements taken on other hardware — production latency, deployment probes
-and historical benchmarks — keep the dates on which they were actually
-observed; a documentation release does not restamp them as new evidence.
+** Current topology, contract, dependency, and test facts are centralised in [`docs/CURRENT_STATE.md`](docs/CURRENT_STATE.md).
 
-Two parts, in two directories. Start with whichever question you came for.
+Two parts, in two directories.
 
 | | What it answers | Where |
 |---|---|---|
